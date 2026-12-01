@@ -1,16 +1,24 @@
 # Firas Bchir
 
-> Software engineer and founder based in Sfax, Tunisia. Co-founder & CTO of Fidèle, a loyalty app for cafés, restaurants and shops in Tunisia, and co-founder & CTO of iLab TN, a studio for software and 3D technology.
+> Entrepreneur and software engineer based in Sfax, Tunisia. Co-founder & CTO of Fidèle, a loyalty app for cafés, restaurants and shops in Tunisia, and co-founder & CTO of iLab TN, a studio for software and 3D technology.
 
 ## About
 
 - Name: Firas Bchir
 - Location: Sfax, Tunisia
+- Occupation: Entrepreneur and software engineer
 - Roles: Co-founder & CTO, Fidèle; Co-founder & CTO, iLab TN
 - Languages: Arabic, French, English
 - Education: Full-Stack Software Development, RBK Tunisia (certificate by Hack Reactor, Galvanize Inc.)
 - Builds with: Flutter, Next.js, Firebase, Supabase, PostgreSQL
 - Before software: ran two Tunisian businesses (finance, hiring, sales and operations) and led a first startup, a 3D game studio.
+
+## Ventures
+
+- Fidèle: co-founder & CTO (current).
+- iLab TN: co-founder & CTO (current).
+- A 3D game studio: first startup, led as founder.
+- Two Tunisian businesses: ran finance, hiring, sales and operations.
 
 ## Selected work
 
